@@ -8,7 +8,7 @@ I build end-to-end projects with honest evaluation: real datasets where possible
 
 | Project | Problem | Result |
 | --- | --- | --- |
-| [Snappfood Persian Sentiment](https://github.com/xwilna/Snappfood-Reviews-Sentiment-Analysis-Hazm) | Sentiment analysis of Persian food-delivery reviews with Hazm preprocessing | 86.23% accuracy on 9,026 held-out reviews |
+| [Snappfood Persian Sentiment](https://github.com/xwilna/Snappfood-Reviews-Sentiment-Analysis-Hazm) | Sentiment analysis of Persian food-delivery reviews with Hazm preprocessing | 86.23% accuracy on 9,026 held-out reviews · [Live demo](https://huggingface.co/spaces/xwilna/snappfood-persian-sentiment) |
 | [Digikala Persian Sentiment](https://github.com/xwilna/digikala-persian-sentiment) | Persian e-commerce review sentiment | 77.76% accuracy, macro-F1 0.6224 |
 | [Persian RAG QA](https://github.com/xwilna/persian-rag-qa) | Retrieval-augmented question answering over Persian documents | BM25 retrieval pipeline with evaluation |
 | [Persian OCR Pipeline](https://github.com/xwilna/persian-ocr-pipeline) | Document preprocessing and OCR for Persian text | Skew correction and OCR evaluation pipeline |
