@@ -31,5 +31,6 @@ Deep learning with PyTorch and MLOps basics — model serving, experiment tracki
 ## Contact
 
 - GitHub: [@xwilna](https://github.com/xwilna)
+- LinkedIn: [Ilya Naderi](https://www.linkedin.com/in/ilya-naderi-62b5281a6)
 - Email: ilyanaderi69@gmail.com
 - Live Demo: [Snappfood Persian Sentiment (Hugging Face Space)](https://huggingface.co/spaces/xwilna/snappfood-persian-sentiment)
